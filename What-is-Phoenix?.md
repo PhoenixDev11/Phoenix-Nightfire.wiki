@@ -1,0 +1,3 @@
+# What is Phoenix?
+
+Phoenix is an OS created on Scratch 3.0 using Turbowarp. I started making Phoenix back in mid-2019, "Phoenix Longhill" was the first version of Phoenix. firebirdOS(formerly PhoenixOS), Is the computer version of Phoenix, while pOS is the mobile version of Phoenix. There are only 2 versions of Phoenix on Scratch, while 6 other versions aren't. Longhill, 5, 7 Codename Leopard, 8, 9, 10/Ocean horn.
